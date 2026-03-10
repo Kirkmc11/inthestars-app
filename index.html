@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>InTheStars — Privacy Policy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg:        #0d0a1a;
+      --surface:   #17122b;
+      --border:    rgba(255,255,255,0.08);
+      --violet:    #9b5de5;
+      --pink:      #e44bb4;
+      --gold:      #f4c542;
+      --white:     #f0eaf8;
+      --muted:     #8a7fa8;
+      --body-font: 'DM Sans', sans-serif;
+      --head-font: 'Cormorant Garamond', serif;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--bg);
+      color: var(--white);
+      font-family: var(--body-font);
+      font-weight: 300;
+      line-height: 1.75;
+      min-height: 100vh;
+    }
+
+    /* ── Background glow ── */
+    body::before {
+      content: '';
+      position: fixed;
+      top: -200px; left: 50%;
+      transform: translateX(-50%);
+      width: 800px; height: 600px;
+      background: radial-gradient(ellipse, rgba(155,93,229,0.18) 0%, transparent 70%);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    /* ── Header ── */
+    header {
+      position: relative;
+      z-index: 1;
+      text-align: center;
+      padding: 72px 24px 56px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .star-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .star-row svg { opacity: 0.7; }
+
+    .app-name {
+      font-family: var(--head-font);
+      font-size: clamp(2.4rem, 6vw, 3.8rem);
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      background: linear-gradient(135deg, #d4a8ff 0%, #ffffff 50%, #f4c542 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      line-height: 1.1;
+    }
+
+    .doc-label {
+      display: inline-block;
+      margin-top: 14px;
+      font-size: 0.75rem;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 100px;
+      padding: 5px 16px;
+    }
+
+    .effective {
+      margin-top: 10px;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    /* ── Layout ── */
+    .container {
+      position: relative;
+      z-index: 1;
+      max-width: 740px;
+      margin: 0 auto;
+      padding: 56px 24px 100px;
+    }
+
+    /* ── TOC ── */
+    .toc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 32px;
+      margin-bottom: 56px;
+    }
+
+    .toc-title {
+      font-size: 0.7rem;
+      font-weight: 500;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+
+    .toc ol {
+      padding-left: 20px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px 24px;
+    }
+
+    .toc ol li { font-size: 0.875rem; }
+
+    .toc ol li a {
+      color: var(--muted);
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+
+    .toc ol li a:hover { color: var(--violet); }
+
+    @media (max-width: 520px) {
+      .toc ol { grid-template-columns: 1fr; }
+    }
+
+    /* ── Sections ── */
+    .section {
+      margin-bottom: 48px;
+      padding-bottom: 48px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section:last-child {
+      border-bottom: none;
+    }
+
+    .section-number {
+      font-size: 0.7rem;
+      font-weight: 500;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--violet);
+      margin-bottom: 8px;
+    }
+
+    .section h2 {
+      font-family: var(--head-font);
+      font-size: clamp(1.4rem, 3vw, 1.9rem);
+      font-weight: 600;
+      color: var(--white);
+      margin-bottom: 20px;
+      line-height: 1.2;
+    }
+
+    .section p {
+      font-size: 0.925rem;
+      color: rgba(240,234,248,0.8);
+      margin-bottom: 14px;
+    }
+
+    .section p:last-child { margin-bottom: 0; }
+
+    .section ul, .section ol {
+      padding-left: 20px;
+      margin-bottom: 14px;
+    }
+
+    .section li {
+      font-size: 0.925rem;
+      color: rgba(240,234,248,0.8);
+      margin-bottom: 6px;
+    }
+
+    .section strong {
+      color: var(--white);
+      font-weight: 500;
+    }
+
+    .highlight-box {
+      background: rgba(155,93,229,0.1);
+      border: 1px solid rgba(155,93,229,0.25);
+      border-radius: 10px;
+      padding: 16px 20px;
+      margin: 20px 0;
+      font-size: 0.875rem;
+      color: rgba(240,234,248,0.85);
+    }
+
+    /* ── Contact card ── */
+    .contact-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 32px;
+      margin-top: 20px;
+    }
+
+    .contact-card p {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-bottom: 6px !important;
+    }
+
+    .contact-card a {
+      color: var(--violet);
+      text-decoration: none;
+    }
+
+    .contact-card a:hover { text-decoration: underline; }
+
+    /* ── Footer ── */
+    footer {
+      position: relative;
+      z-index: 1;
+      text-align: center;
+      padding: 32px 24px;
+      border-top: 1px solid var(--border);
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    footer span {
+      color: var(--violet);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="star-row">
+      <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+        <path d="M7 0L8.5 5.5H14L9.5 8.5L11 14L7 11L3 14L4.5 8.5L0 5.5H5.5L7 0Z" fill="#f4c542"/>
+      </svg>
+      <span style="font-size:0.75rem;letter-spacing:0.2em;text-transform:uppercase;color:#8a7fa8;font-family:'DM Sans',sans-serif;">InTheStars</span>
+      <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+        <path d="M7 0L8.5 5.5H14L9.5 8.5L11 14L7 11L3 14L4.5 8.5L0 5.5H5.5L7 0Z" fill="#f4c542"/>
+      </svg>
+    </div>
+    <div class="app-name">Privacy Policy</div>
+    <div class="doc-label">Legal Document</div>
+    <div class="effective">Effective date: 1 June 2025</div>
+  </header>
+
+  <div class="container">
+
+    <div class="toc">
+      <div class="toc-title">Contents</div>
+      <ol>
+        <li><a href="#s1">Introduction</a></li>
+        <li><a href="#s2">Data Controller</a></li>
+        <li><a href="#s3">Information We Collect</a></li>
+        <li><a href="#s4">How We Use Your Information</a></li>
+        <li><a href="#s5">Advertising</a></li>
+        <li><a href="#s6">How We Share Your Information</a></li>
+        <li><a href="#s7">Data Storage &amp; Security</a></li>
+        <li><a href="#s8">Data Retention</a></li>
+        <li><a href="#s9">Your Rights</a></li>
+        <li><a href="#s10">Children's Privacy</a></li>
+        <li><a href="#s11">Changes to This Policy</a></li>
+        <li><a href="#s12">Contact Us</a></li>
+      </ol>
+    </div>
+
+    <div class="section" id="s1">
+      <div class="section-number">Section 01</div>
+      <h2>Introduction</h2>
+      <p>Welcome to InTheStars ("we", "our", or "us"). This Privacy Policy explains how we collect, use, disclose, and safeguard your personal information when you use the InTheStars mobile application available on the Apple App Store.</p>
+      <p>By downloading or using the App, you agree to the collection and use of information in accordance with this policy. If you do not agree, please do not use the App.</p>
+      <p>We are committed to protecting your privacy and handling your data responsibly in compliance with applicable laws including the General Data Protection Regulation (GDPR), the California Consumer Privacy Act (CCPA), and Apple's App Store Guidelines.</p>
+    </div>
+
+    <div class="section" id="s2">
+      <div class="section-number">Section 02</div>
+      <h2>Data Controller</h2>
+      <p>The data controller responsible for your personal information is:</p>
+      <div class="contact-card">
+        <p><strong style="color:#f0eaf8;">Kirk Mc Mahon</strong></p>
+        <p>Email: <a href="mailto:kirk@you-nameit.co.za">kirk@you-nameit.co.za</a></p>
+        <p>Website: <a href="https://kirkmc11.github.io/inthestars-app">kirkmc11.github.io/inthestars-app</a></p>
+      </div>
+    </div>
+
+    <div class="section" id="s3">
+      <div class="section-number">Section 03</div>
+      <h2>Information We Collect</h2>
+      <p><strong>Information You Provide Directly:</strong></p>
+      <ul>
+        <li>Account information such as your name and email address when you register.</li>
+        <li>Profile information including biography, location, birthday, and interests that you choose to add.</li>
+        <li>Journal entries, goals, and personal reflections you create within the App.</li>
+        <li>Profile photographs you upload.</li>
+        <li>Communications you send to us for support purposes.</li>
+      </ul>
+      <p><strong>Information Collected Automatically:</strong></p>
+      <ul>
+        <li>Device type, model, and operating system version.</li>
+        <li>Unique device identifiers (e.g. IDFA — Identifier for Advertisers).</li>
+        <li>App version and crash logs.</li>
+        <li>Usage data such as features accessed, session duration, and in-app interactions.</li>
+        <li>Firebase Authentication tokens for secure sign-in.</li>
+      </ul>
+      <div class="highlight-box">
+        <strong>Location Data:</strong> The App does not request or collect precise GPS location data. Any location in your profile is entered voluntarily by you and is not used for tracking.
+      </div>
+      <p><strong>Cookies and Tracking Technologies:</strong> The App does not use browser cookies. However, we and our third-party partners use mobile advertising identifiers (IDFA on iOS) to serve relevant advertisements, and Firebase SDK tokens for app performance monitoring. You can reset your IDFA at any time in Settings &gt; Privacy &amp; Security &gt; Tracking.</p>
+    </div>
+
+    <div class="section" id="s4">
+      <div class="section-number">Section 04</div>
+      <h2>How We Use Your Information</h2>
+      <p>We use the information we collect to:</p>
+      <ul>
+        <li>Provide, operate, and maintain the App and its features.</li>
+        <li>Create and manage your account.</li>
+        <li>Personalise your experience including daily inspiration content.</li>
+        <li>Enable journal entries, goal tracking, and My Journey statistics.</li>
+        <li>Display advertisements through Google AdMob (Basic plan users).</li>
+        <li>Process Premium subscription payments through Apple In-App Purchase.</li>
+        <li>Analyse App usage and improve performance.</li>
+        <li>Communicate with you regarding support, updates, or account matters.</li>
+        <li>Comply with legal obligations.</li>
+      </ul>
+    </div>
+
+    <div class="section" id="s5">
+      <div class="section-number">Section 05</div>
+      <h2>Advertising &amp; Ad Personalisation</h2>
+      <p>Our App uses <strong>Google AdMob</strong> to display rewarded video advertisements to Basic (free) plan users. AdMob may collect and use data to serve personalised advertisements based on your interests, including your IDFA, IP address, device information, and app interaction data.</p>
+      <p>You may opt out of personalised ads by going to Settings &gt; Privacy &amp; Security &gt; Tracking, or by upgrading to a Premium subscription to remove all advertisements entirely.</p>
+      <div class="highlight-box">
+        In compliance with Apple's App Tracking Transparency framework, we will present a prompt requesting your permission before tracking your activity across other apps and websites for advertising purposes.
+      </div>
+    </div>
+
+    <div class="section" id="s6">
+      <div class="section-number">Section 06</div>
+      <h2>How We Share Your Information</h2>
+      <p>We do not sell your personal information. We may share your data with the following third parties only as necessary to operate the App:</p>
+      <ul>
+        <li><strong>Google LLC</strong> (Firebase Authentication, Firestore, Cloud Storage, AdMob) — for app infrastructure and advertising.</li>
+        <li><strong>Apple Inc.</strong> — for In-App Purchase processing and App Store compliance.</li>
+        <li><strong>Legal authorities</strong> — where required by applicable law, court order, or government regulation.</li>
+      </ul>
+    </div>
+
+    <div class="section" id="s7">
+      <div class="section-number">Section 07</div>
+      <h2>Data Storage &amp; Security</h2>
+      <p>Your data is stored securely using Google Firebase services, including Firestore and Cloud Storage. Firebase is hosted on Google Cloud Platform with industry-standard encryption in transit (TLS) and at rest.</p>
+      <p>Journal entries, goals, and profile data are stored on a per-user basis and are accessible only to your authenticated account.</p>
+    </div>
+
+    <div class="section" id="s8">
+      <div class="section-number">Section 08</div>
+      <h2>Data Retention</h2>
+      <ul>
+        <li>Account and profile data — retained for the duration of your account.</li>
+        <li>Journal entries and goals — retained until you delete them or close your account.</li>
+        <li>Authentication logs — retained for up to 90 days for security purposes.</li>
+        <li>Advertising data — governed by Google AdMob's own retention policies.</li>
+      </ul>
+      <p>Upon account deletion, we will delete or anonymise your personal data within 30 days, except where retention is required by law.</p>
+    </div>
+
+    <div class="section" id="s9">
+      <div class="section-number">Section 09</div>
+      <h2>Your Rights</h2>
+      <p>Depending on your location, you may have the right to access, correct, delete, or restrict processing of your personal data. To exercise any of these rights, please contact us at <a href="mailto:kirk@you-nameit.co.za" style="color:var(--violet)">kirk@you-nameit.co.za</a>.</p>
+    </div>
+
+    <div class="section" id="s10">
+      <div class="section-number">Section 10</div>
+      <h2>Children's Privacy</h2>
+      <p>The App is not directed to children under the age of 13. We do not knowingly collect personal information from children under 13. If you believe we have inadvertently collected such information, please contact us immediately.</p>
+    </div>
+
+    <div class="section" id="s11">
+      <div class="section-number">Section 11</div>
+      <h2>Changes to This Policy</h2>
+      <p>We may update this Privacy Policy from time to time. We will notify you of any material changes by updating the effective date at the top of this page and, where appropriate, through an in-app notification.</p>
+    </div>
+
+    <div class="section" id="s12">
+      <div class="section-number">Section 12</div>
+      <h2>Contact Us</h2>
+      <p>If you have any questions about this Privacy Policy, please contact us:</p>
+      <div class="contact-card">
+        <p><strong style="color:#f0eaf8;">Kirk Mc Mahon</strong></p>
+        <p>Email: <a href="mailto:kirk@you-nameit.co.za">kirk@you-nameit.co.za</a></p>
+        <p>Website: <a href="https://kirkmc11.github.io/inthestars-app">kirkmc11.github.io/inthestars-app</a></p>
+      </div>
+    </div>
+
+  </div>
+
+  <footer>
+    <p>© 2025 Kirk Mc Mahon · InTheStars · All rights reserved · Built with <span>✦</span></p>
+  </footer>
+
+</body>
+</html>
